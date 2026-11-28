@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="100%" height="112" role="img" aria-label="Open World Telemetry Bus">
+  <defs>
+    <linearGradient id="busBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B11"/>
+      <stop offset="50%" stop-color="#0B131F"/>
+      <stop offset="100%" stop-color="#070B11"/>
+    </linearGradient>
+    <linearGradient id="scanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="108" rx="10" fill="url(#busBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="20" y="2" width="220" height="2" fill="url(#scanBar)">
+    <animate attributeName="x" values="-200;900;-200" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="26" y="32" class="mono" font-size="11" fill="#00F0FF" letter-spacing="1.2">PUBLIC TELEMETRY BUS // ZERO-DEPENDENCY OPEN WORLD INTERFACES</text>
+  <text x="894" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#10B981">MIT · NO API KEYS · AUDITABLE</text>
+
+  <line x1="26" y1="45" x2="894" y2="45" stroke="#1E293B" stroke-width="1"/>
+
+  <g class="mono" font-size="11" transform="translate(26, 62)">
+    <rect x="0"   y="0" width="162" height="32" rx="6" fill="#0E1726" stroke="#00F0FF" stroke-opacity="0.4"/>
+    <text x="81"  y="20" text-anchor="middle" fill="#E2E8F0">NODE ESM + SQLITE</text>
+
+    <rect x="175" y="0" width="162" height="32" rx="6" fill="#0E1726" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="256" y="20" text-anchor="middle" fill="#E2E8F0">REST · OPENAPI 3.1</text>
+
+    <rect x="350" y="0" width="168" height="32" rx="6" fill="#0E1726" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="434" y="20" text-anchor="middle" fill="#E2E8F0">MCP AGENT STDIO</text>
+
+    <rect x="531" y="0" width="162" height="32" rx="6" fill="#0E1726" stroke="#F59E0B" stroke-opacity="0.4"/>
+    <text x="612" y="20" text-anchor="middle" fill="#E2E8F0">PYTHON STDLIB</text>
+
+    <rect x="706" y="0" width="162" height="32" rx="6" fill="#0E1726" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="787" y="20" text-anchor="middle" fill="#E2E8F0">LIVE RADAR UI</text>
+  </g>
+</svg>
