@@ -28,7 +28,7 @@
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
       .cursor { animation: blink 1.15s steps(1) infinite; }
       .pulse { animation: pulseOp 2.8s ease-in-out infinite; }
-      .spinSlow { transform-origin: 765px 168px; animation: rot 28s linear infinite; }
+      .spinSlow { transform-box: view-box; transform-origin: 765px 168px; animation: rot 28s linear infinite; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
       @keyframes pulseOp { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
       @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
