@@ -6,7 +6,7 @@
 
 <a href="https://shadojus.com"><img src="https://img.shields.io/badge/PORTAL-shadojus.com-00F0FF?style=for-the-badge&labelColor=0B1018" alt="shadojus.com"/></a>
 <img src="https://img.shields.io/badge/PARADIGM-MORPHOLOGICAL_SYSTEMS-10B981?style=for-the-badge&labelColor=0B1018" alt="Morphological Systems"/>
-<img src="https://img.shields.io/badge/OPEN_TELEMETRY-ZERO--DEPENDENCY-F59E0B?style=for-the-badge&labelColor=0B1018" alt="Zero-Dependency Open Telemetry"/>
+<img src="https://img.shields.io/badge/OPEN_TELEMETRY-12_LIVE_INTERFACES-F59E0B?style=for-the-badge&labelColor=0B1018" alt="12 Zero-Dependency Open Telemetry Interfaces"/>
 
 </div>
 
@@ -45,7 +45,7 @@ I engineer **living mediums** — shape-shifting graph topologies that reorganiz
 
 <br/>
 
-### `0x03 // OPEN_WORLD_INTERFACES` <sub>`PUBLIC TELEMETRY SUITE`</sub>
+### `0x03 // OPEN_WORLD_INTERFACES` <sub>`12 ZERO-DEPENDENCY PUBLIC TELEMETRY INSTRUMENTS`</sub>
 
 <div align="center">
 <img src="./assets/telemetry-bus.svg" width="100%" alt="Open World Telemetry Bus" />
@@ -53,29 +53,20 @@ I engineer **living mediums** — shape-shifting graph topologies that reorganiz
 
 Every public interface below ships with **zero runtime dependencies** across **5 surfaces**: `Node ESM / TypeScript SDK`, self-hosted `OpenAPI 3.1 REST Server`, `Terminal CLI`, `MCP Server (--mcp)` for AI agents, `Python Stdlib Client`, and a self-contained **Dark-Instrument Live Explorer**:
 
-| Instrument | Scope &amp; Primary Signals | Quick Console Probe | Live Radar |
+| Instrument | Scope &amp; Primary Signals | Quick Console Probe | Live Explorer |
 | :--- | :--- | :--- | :---: |
-| **[`open-weather-stations`](https://github.com/Shadojus/open-weather-stations)** | Global physical surface &amp; aviation stations (`NOAA METAR`, `DWD CDC`, `WMO/ISD`, `GeoSphere`, `MET Norway`) — exact station coords, elevation &amp; live telemetry. | `npx @shadojus/open-weather-stations near 48.14,11.58 --live` | [**`[OPEN RADAR ↗]`**](https://shadojus.github.io/open-weather-stations/) |
-| **[`open-world-cams`](https://github.com/Shadojus/open-world-cams)** | Curated official public cameras worldwide — road/mountain passes, ocean buoys, volcanoes &amp; astronomical all-sky domes with viewing cones (`azimuth°`) &amp; strict provenance. | `npx @shadojus/open-world-cams near 60.17,24.94` | [**`[OPEN RADAR ↗]`**](https://shadojus.github.io/open-world-cams/) |
-| **[`open-postcodes`](https://github.com/Shadojus/open-postcodes)** | Worldwide postal resolution &amp; 250-territory postal grammar (`52` no-postcode territories explicitly modeled, `18` honest precision ranks, `<1ms` SQLite reverse lookup). | `npx @shadojus/open-postcodes lookup "SW1A 1AA" --country GB` | [**`[OPEN ATLAS ↗]`**](https://shadojus.github.io/open-postcodes/) |
-| **[`open-earth-pulse`](https://github.com/Shadojus/open-earth-pulse)** | Real-time global earthquakes, volcanic activity, wildfires &amp; CAP severe weather alerts (`USGS`, `EMSC`, `NASA EONET`, `DWD`, `NWS`) + Gutenberg-Richter energy telemetry. | `npx @shadojus/open-earth-pulse feed --min-mag 4.5 --live` | [**`[OPEN PULSE ↗]`**](https://shadojus.github.io/open-earth-pulse/) |
-
-<details>
-<summary><b><code>[+] EXPAND_UPCOMING_BUS_MODULES (WAVE_02 &amp; WAVE_03 // 08 INTERFACES IN FLIGHT)</code></b></summary>
-<br/>
-
-| Module | Signal Domain | Upstream Open Feeds |
-| :--- | :--- | :--- |
-| `open-env-sensors` | Ambient air (`PM2.5`/`NO2`), river flood gauges &amp; gamma radiation (`µSv/h`) | Sensor.Community · UBA · Pegelonline · USGS Water · BfS ODL |
-| `open-elevation-terrain` | Global DEM elevation (`m`), route profiles, slope &amp; curvature-aware line-of-sight | Copernicus DEM · SRTM · Terrarium Zlib Decoder |
-| `open-sky-telemetry` | Orbital TLE satellite passes, solar wind / `Kp` aurora &amp; offline sun/moon ephemeris | CelesTrak · NOAA SWPC · Deterministic Ephemeris |
-| `open-energy-grid` | Generation mix, `CO2` intensity, day-ahead spot prices &amp; EV charging registry | SMARD · Energy-Charts · BNetzA Registry |
-| `open-transit-radar` | Worldwide public transit stops, GTFS schedules &amp; real-time departures | Mobility Database (`2,000+` feeds) · DELFI · Entur · SBB |
-| `open-air-sea` | Open ADS-B airspace transponder state, offshore wave buoys &amp; harmonic tides | ADSB.lol · OpenSky · NOAA NDBC &amp; CO-OPS |
-| `open-holidays-calendar` | Deterministic public holidays (subdivision-level), school breaks &amp; business-day math | Gauss/Meeus Engine · Regional Statutory Rules |
-| `open-fx-macro` | Central-bank reference FX rates since 1999 &amp; sovereign macro indicators | ECB · Bundesbank · SNB · World Bank Open Data |
-
-</details>
+| **[`open-weather-stations`](https://github.com/Shadojus/open-weather-stations)** | Global physical surface &amp; aviation stations (`NOAA METAR`, `DWD CDC`, `WMO/ISD`, `GeoSphere`, `MET Norway`) — exact coords, elevation &amp; live telemetry. | `npx @shadojus/open-weather-stations near 48.14,11.58 --live` | [**`[RADAR ↗]`**](https://shadojus.github.io/open-weather-stations/) |
+| **[`open-world-cams`](https://github.com/Shadojus/open-world-cams)** | Curated official public cameras worldwide — mountain passes, ocean buoys, volcanoes &amp; observatory all-sky domes with viewing cones (`azimuth°`) &amp; provenance. | `npx @shadojus/open-world-cams near 60.17,24.94` | [**`[RADAR ↗]`**](https://shadojus.github.io/open-world-cams/) |
+| **[`open-postcodes`](https://github.com/Shadojus/open-postcodes)** | Worldwide postal resolution &amp; 250-territory postal grammar (`52` no-postcode territories explicitly modeled, `24` honest precision kinds, `<1ms` SQLite lookup). | `npx @shadojus/open-postcodes lookup "SW1A 1AA" --country GB` | [**`[ATLAS ↗]`**](https://shadojus.github.io/open-postcodes/) |
+| **[`open-earth-pulse`](https://github.com/Shadojus/open-earth-pulse)** | Real-time global earthquakes, volcanic activity, wildfires &amp; CAP severe weather alerts (`USGS`, `EMSC`, `NASA EONET`, `DWD`, `NWS`) + Gutenberg-Richter energy. | `npx @shadojus/open-earth-pulse feed --min-mag 4.5 --live` | [**`[PULSE ↗]`**](https://shadojus.github.io/open-earth-pulse/) |
+| **[`open-env-sensors`](https://github.com/Shadojus/open-env-sensors)** | Ambient air quality (`PM2.5`/`NO2`), live river flood gauges &amp; gamma radiation (`µSv/h`) across `Sensor.Community`, `UBA`, `Pegelonline`, `USGS` &amp; `BfS ODL`. | `npx @shadojus/open-env-sensors near 50.94,6.96` | [**`[RADAR ↗]`**](https://shadojus.github.io/open-env-sensors/) |
+| **[`open-elevation-terrain`](https://github.com/Shadojus/open-elevation-terrain)** | Global DEM elevation (`m`), route profiles, Horn 3×3 slope &amp; curvature-aware line-of-sight with a pure-zlib PNG Terrarium codec. | `npx @shadojus/open-elevation-terrain elevation 47.421,10.985` | [**`[TERRAIN ↗]`**](https://shadojus.github.io/open-elevation-terrain/) |
+| **[`open-sky-telemetry`](https://github.com/Shadojus/open-sky-telemetry)** | Orbital TLE/OMM satellite passes, solar wind / `Kp` aurora ovals &amp; deterministic offline sun/moon/twilight ephemeris (`CelesTrak` + `NOAA SWPC`). | `npx @shadojus/open-sky-telemetry ephemeris 48.14,11.58` | [**`[ORBIT ↗]`**](https://shadojus.github.io/open-sky-telemetry/) |
+| **[`open-energy-grid`](https://github.com/Shadojus/open-energy-grid)** | Live power generation mix, `CO2` intensity, day-ahead spot prices (`€/MWh`), EV fast-charging hubs &amp; greenest/cheapest window scheduler (`SMARD`, `Energy-Charts`). | `npx @shadojus/open-energy-grid optimal-window DE --hours 3` | [**`[GRID ↗]`**](https://shadojus.github.io/open-energy-grid/) |
+| **[`open-transit-radar`](https://github.com/Shadojus/open-transit-radar)** | Worldwide public transit GTFS-to-SQLite compiler, `2,000+` open feed catalog &amp; live departures (`Mobility Database`, `DELFI`, `Entur`, `SBB`). | `npx @shadojus/open-transit-radar near 47.378,8.540` | [**`[BOARD ↗]`**](https://shadojus.github.io/open-transit-radar/) |
+| **[`open-air-sea`](https://github.com/Shadojus/open-air-sea)** | Open ADS-B airspace transponders, `NOAA NDBC` offshore wave buoys &amp; `CO-OPS` harmonic tide predictions (`MLLW` high/low curves). | `npx @shadojus/open-air-sea aircraft 50.04,8.56` | [**`[RADAR ↗]`**](https://shadojus.github.io/open-air-sea/) |
+| **[`open-holidays-calendar`](https://github.com/Shadojus/open-holidays-calendar)** | Deterministic worldwide statutory holidays (all 16 DE states, AT, CH cantons, 32 countries), school breaks &amp; business-day SLA math. | `npx @shadojus/open-holidays-calendar holidays DE 2026 --sub DE-BY` | [**`[MATRIX ↗]`**](https://shadojus.github.io/open-holidays-calendar/) |
+| **[`open-fx-macro`](https://github.com/Shadojus/open-fx-macro)** | Audit-grade central-bank reference FX rates (`ECB`, `Bundesbank`, `SNB`) with automatic business-day fallback &amp; sovereign CPI/GDP macro series. | `npx @shadojus/open-fx-macro convert 100 USD EUR` | [**`[TERMINAL ↗]`**](https://shadojus.github.io/open-fx-macro/) |
 
 <br/>
 
